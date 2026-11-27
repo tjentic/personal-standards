@@ -2,6 +2,8 @@
 
 The optional `explain-and-quiz` workflow lets a learner choose a question about a completed code change. The agent explains the chosen topic, asks a follow-up, and can record what the answer demonstrates.
 
+During development the plugin follows commits on `main`. Give it a version and a Git tag when making a release.
+
 ## Try it
 
 Give an agent the workflow file and the path of the stack's local standards checkout. With this repository selected as a plugin in Claude Code or Codex, ask for `explain-and-quiz` by name. An explicit project preference can also select the workflow for future completed tasks. [Workflow](standards/workflow/explain-and-quiz.md) · [Agent entry point](skills/explain-and-quiz/SKILL.md)
