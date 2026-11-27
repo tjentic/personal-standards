@@ -20,7 +20,11 @@ class ProgressError(Exception):
 
 def git(root: Path, env: dict[str, str], *args: str, ok: tuple[int, ...] = (0,)) -> str:
     result = subprocess.run(
-        ["git", "-C", str(root), *args], capture_output=True, timeout=15, env=env
+        ["git", "-C", str(root), *args],
+        capture_output=True,
+        check=False,
+        timeout=15,
+        env=env,
     )
     if result.returncode not in ok:
         raise ProgressError(

@@ -26,7 +26,7 @@ def run_helper(
     if observation is not None:
         args.append("--record")
     return subprocess.run(
-        args, input=observation, capture_output=True, text=True, timeout=15
+        args, input=observation, capture_output=True, check=False, text=True, timeout=15
     )
 
 
