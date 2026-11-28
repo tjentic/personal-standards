@@ -4,7 +4,7 @@ The `personal:rules` skill covers interface changes, development migration basel
 
 ## Enable the plugin for a project
 
-The examples use a registered marketplace named `local-standards`. Substitute your marketplace's name. The hook runs Python 3 using the `python` command on the host's PATH.
+The examples use a registered marketplace named `local-standards`. Substitute your marketplace's name. The hook uses the packaged launcher and Python 3 on PATH. On Windows, Codex also needs the `pythonw` executable supplied with Python.
 
 **Claude Code.** From the project directory, run the following command and open a new session. Local scope enables the plugin in that project for your account.
 
@@ -51,3 +51,7 @@ python scripts/learning_progress.py /path/to/python-standards
 The helper prints a path that can be opened as ordinary Markdown. The workflow records one observation only after the learner answers a selected question. When packaging a stack for a local marketplace, use its tracked Git revision as the package source so an ignored progress file stays in the learner's working checkout. [Progress helper](scripts/learning_progress.py)
 
 Run the helper's regression tests from the checkout with `python -m pytest`. They use temporary Git repositories.
+
+## Updating plugin hooks
+
+Edit the shared command registrations in `hooks/hooks.json`. The generated Codex configuration and its Windows helper live together in `.codex-plugin/`. From the `plugin-tools` checkout at the revision pinned in CI, run `python bundle.py /path/to/this-plugin` and commit the generated bundle. CI checks the launcher and both native manifests against that revision.

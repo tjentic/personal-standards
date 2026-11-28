@@ -1,0 +1,3 @@
+/hooks/** text=auto eol=lf
+/.codex-plugin/** text eol=lf
+*.exe binary
