@@ -1,6 +1,6 @@
 # Personal standards
 
-The `rules` skill covers interface changes, development migration baselines and proportionate implementation. When this plugin is enabled in a project, its `SessionStart` hook supplies the full rules before the first turn and on resume. It reads the rules from the installed package. The optional quiz runs when requested or separately selected. [Engineering rules](standards/convention/rules.md) · [Skill](skills/rules/SKILL.md)
+The `personal:rules` skill covers interface changes, development migration baselines and proportionate implementation. When this plugin is enabled in a project, its `SessionStart` hook supplies the full rules before the first turn and on resume. It reads the rules from the installed package. The optional quiz runs when requested or separately selected. [Engineering rules](standards/convention/rules.md) · [Skill](skills/rules/SKILL.md)
 
 ## Enable the plugin for a project
 
@@ -9,20 +9,20 @@ The examples use a registered marketplace named `local-standards`. Substitute yo
 **Claude Code.** From the project directory, run the following command and open a new session. Local scope enables the plugin in that project for your account.
 
 ```sh
-claude plugin install personal-standards@local-standards --scope local
+claude plugin install personal@local-standards --scope local
 ```
 
-**Codex.** Install the package with `codex plugin add personal-standards@local-standards`. That command enables the plugin at user scope. For project-only use, set its entry in your user `~/.codex/config.toml` to the following value.
+**Codex.** Install the package with `codex plugin add personal@local-standards`. That command enables the plugin at user scope. For project-only use, set its entry in your user `~/.codex/config.toml` to the following value.
 
 ```toml
-[plugins."personal-standards@local-standards"]
+[plugins."personal@local-standards"]
 enabled = false
 ```
 
 Enable it in the trusted project's `.codex/config.toml`.
 
 ```toml
-[plugins."personal-standards@local-standards"]
+[plugins."personal@local-standards"]
 enabled = true
 ```
 
@@ -30,9 +30,11 @@ Open Codex in the project, review and trust the plugin's `SessionStart` hook whe
 
 Both native CLIs can load the plugin directly. For teams sharing rules through checked-in project instructions, the same [rules file](standards/convention/rules.md) can instead be selected by path at a pinned revision. Use one delivery method per project to avoid duplicating the rules. Issue tracking and bot access are independent choices.
 
+When upgrading from the previous plugin name, change your marketplace entry and project settings from `personal-standards` to `personal`, then reinstall from the same repository.
+
 ## Optional learning workflow
 
-Give an agent the workflow file and the path of the stack's local standards checkout. With this repository selected as a plugin in Claude Code or Codex, ask for `explain-and-quiz` by name. An explicit project preference can also select the workflow for future completed tasks. [Workflow](standards/workflow/explain-and-quiz.md) · [Agent entry point](skills/explain-and-quiz/SKILL.md)
+Give an agent the workflow file and the path of the stack's local standards checkout. With this repository selected as a plugin in Claude Code or Codex, ask for `personal:explain-and-quiz` by name. An explicit project preference can also select the workflow for future completed tasks. [Workflow](standards/workflow/explain-and-quiz.md) · [Agent entry point](skills/explain-and-quiz/SKILL.md)
 
 > Finish and verify the change, then use explain-and-quiz. Use my Python standards checkout at `<path-to-python-standards>` for progress.
 

@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "personal-standards",
+  "name": "personal",
   "description": "Personal engineering conventions and an optional workflow for learning from completed changes.",
   "author": { "name": "Tommy Seery" }
 }
