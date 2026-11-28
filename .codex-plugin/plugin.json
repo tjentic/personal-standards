@@ -1,0 +1,8 @@
+{
+  "name": "personal-standards",
+  "description": "Personal engineering conventions and an optional workflow for learning from completed changes.",
+  "author": {
+    "name": "Tommy Seery"
+  },
+  "hooks": "./hooks/codex.json"
+}
