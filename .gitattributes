@@ -1,3 +1,4 @@
 /hooks/** text=auto eol=lf
-/.codex-plugin/plugin.json text eol=lf
+/.codex-plugin/** text eol=lf
+/tests/test_packaged_hooks.py text eol=lf
 *.exe binary

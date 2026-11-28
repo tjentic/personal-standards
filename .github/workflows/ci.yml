@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: tjentic/plugin-tools@dec202d2e409779cdd46b0f072a0c0fd50bfc5a0
+      - uses: tjentic/plugin-tools@87066ab00827ca534f6031e1514471746a3da309
       - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
       - run: uvx --from pytest pytest -q
   native-windows:
@@ -22,6 +22,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: tjentic/plugin-tools/native-windows@dec202d2e409779cdd46b0f072a0c0fd50bfc5a0
+      - uses: tjentic/plugin-tools/native-windows@87066ab00827ca534f6031e1514471746a3da309
         with:
           plugin: ${{ github.workspace }}
