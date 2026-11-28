@@ -1,2 +1,3 @@
 /hooks/** text=auto eol=lf
+/.codex-plugin/plugin.json text eol=lf
 *.exe binary
