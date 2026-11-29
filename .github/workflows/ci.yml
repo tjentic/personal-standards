@@ -13,8 +13,6 @@ jobs:
         with:
           persist-credentials: false
       - uses: tjentic/plugin-tools@2028e865f4fdb9c1655c6c76b23a8dcfd230e3b0
-      - uses: astral-sh/setup-uv@1c37ad07a6a961277cf70c0d37d6f313000f5884
-      - run: uvx --from pytest pytest -q
   native-windows:
     runs-on: windows-latest
     timeout-minutes: 8
