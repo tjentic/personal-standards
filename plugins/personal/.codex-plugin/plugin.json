@@ -2,7 +2,7 @@
   "author": {
     "name": "Tommy Seery"
   },
-  "description": "Personal engineering conventions and an optional workflow for learning from completed changes.",
+  "description": "Personal engineering conventions: replacing an interface in one cutover, reworking development migration baselines and keeping implementation proportionate.",
   "name": "personal",
   "skills": [
     "./skills/conventions/"
