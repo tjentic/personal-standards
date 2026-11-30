@@ -3,6 +3,8 @@
     "name": "Tommy Seery"
   },
   "description": "Personal engineering conventions and an optional workflow for learning from completed changes.",
-  "hooks": "./.codex-plugin/hooks.json",
-  "name": "personal"
+  "name": "personal",
+  "skills": [
+    "./skills/conventions/"
+  ]
 }
