@@ -7,7 +7,5 @@
       }
     }
   },
-  "enabledPlugins": {
-    "python@tjentic": true
-  }
+  "enabledPlugins": {}
 }
