@@ -44,4 +44,3 @@ When upgrading from the previous plugin name, change your marketplace entry and 
 ## Merging
 
 `.tjentic/config.toml` sets `merge = "agents"`, so agents merge this repository's pull requests once the required checks pass. Until TJentic reads that file, [AGENTS.md](AGENTS.md) carries a temporary copy of the rule.
-
