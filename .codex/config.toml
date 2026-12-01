@@ -1,3 +1,6 @@
 [marketplaces.tjentic]
 source_type = "git"
 source = "https://github.com/tjentic/marketplace.git"
+
+[plugins."personal@tjentic"]
+enabled = true
