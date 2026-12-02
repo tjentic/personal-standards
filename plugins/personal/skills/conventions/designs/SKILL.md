@@ -10,7 +10,7 @@ Owns what changes about requirements and design in your own projects: floors, le
 ## Agreed
 
 - Keep pages short. A brief fits on one screen. At a full level, the requirements fit on one page and the design is as short as its checklist allows. Add a change log line only when the approach changes. Why: you are the only reader who must accept the page, and a long page delays that read without catching more. Source: Tommy, 2026-12-02.
-- These need at least a full level: a change to who or what may act, such as merge authority, gates or credentials; and a store schema that installations already running depend on. Rewriting a development baseline stays at the level `personal:migration-baselines` allows. Why: a gate or a live store can't be undone by a revert, while a development baseline can be rebuilt. Source: Tommy, 2026-12-02.
+- These need at least a full level: a change to who or what may act, such as merge authority, gates or credentials; and a store schema that installations already running depend on. Rewriting a development baseline stays at the level `personal:migrations` allows. Why: a gate or a live store can't be undone by a revert, while a development baseline can be rebuilt. Source: Tommy, 2026-12-02.
 - Requirements and designs live in the repository's `designs/` folder, and the user alone accepts them. Why: in your own project there is no product owner or review board, and the repository is where the next session looks. Source: Tommy, 2026-12-02.
 
 ```text
