@@ -4,3 +4,6 @@ source = "https://github.com/tjentic/marketplace.git"
 
 [plugins."personal@tjentic"]
 enabled = true
+
+[plugins."design@tjentic"]
+enabled = true
