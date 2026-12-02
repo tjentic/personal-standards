@@ -2,9 +2,9 @@
 
 The `personal` plugin holds four conventions, each written in full in its own skill:
 
-- `personal:one-cutover`: replace an interface in one cutover. [Skill](plugins/personal/skills/conventions/one-cutover/SKILL.md)
-- `personal:migration-baselines`: rework development migration baselines. [Skill](plugins/personal/skills/conventions/migration-baselines/SKILL.md)
-- `personal:proportionate-implementation`: keep implementation proportionate. [Skill](plugins/personal/skills/conventions/proportionate-implementation/SKILL.md)
+- `personal:replacements`: replace an interface in one cutover. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
+- `personal:migrations`: rework development migration baselines. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
+- `personal:implementation`: keep implementation proportionate. [Skill](plugins/personal/skills/conventions/implementation/SKILL.md)
 - `personal:designs`: short requirements and designs, and the floors in your own projects. [Skill](plugins/personal/skills/conventions/designs/SKILL.md)
 
 Quizzes and debriefs belong to the [learning plugin](https://github.com/tjentic/learning-standards).
