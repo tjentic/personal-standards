@@ -12,3 +12,7 @@ Find the people, code and tools that use the old interface. Update known callers
 Remove superseded names, aliases, adapters and fallback paths, as `personal:implementation` says. Reset existing data to the new format, as `personal:migrations` says, rather than converting it.
 
 Verify the operation through the entry point people actually use on each supported platform. For a renamed command, start a fresh shell and complete a representative task through the installed command.
+
+## Check
+
+Check that every caller, configuration, registration, generated file and document of the old interface changed in the same change, that no name, alias, adapter or fallback for it remains, and that the new one works through the entry point people use on each supported platform.
