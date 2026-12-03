@@ -9,6 +9,7 @@
   },
   "enabledPlugins": {
     "personal@tjentic": true,
-    "design@tjentic": true
+    "design@tjentic": true,
+    "template@tjentic": true
   }
 }
