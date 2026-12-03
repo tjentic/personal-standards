@@ -7,8 +7,6 @@ description: Use when a change replaces an interface such as a command, file for
 
 Owns how an interface is replaced: finding its users, updating them together, removing what it superseded and verifying the new one.
 
-Find the people, code and tools that use the old interface. Update known callers, project configuration, installed command registrations, generated files and documentation in the same change. Coordinate the change with consumers released separately.
+Find the people, code and tools that use the old interface. In the same change, update known callers, project configuration, installed command registrations, generated files and documentation, and remove superseded names, aliases, adapters and fallback paths as `personal:implementation` says. Coordinate with consumers released separately. Reset existing data to the new format as `personal:migrations` says.
 
-Remove superseded names, aliases, adapters and fallback paths, as `personal:implementation` says. Reset existing data to the new format, as `personal:migrations` says, rather than converting it.
-
-Verify the operation through the entry point people actually use on each supported platform. For a renamed command, start a fresh shell and complete a representative task through the installed command.
+Verify through the entry point people use on each supported platform. For a renamed command, complete a representative task through the installed command in a fresh shell.

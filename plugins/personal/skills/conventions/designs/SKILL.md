@@ -5,18 +5,16 @@ description: Use when choosing the level of a change in your own projects, or wr
 
 # Designs in your own projects
 
-Owns what changes about requirements and design in your own projects: floors, length, where pages live and who accepts them. The levels, contents and procedure are `design:levels`, `design:requirements`, `design:approach` and `design:write`; this convention only tightens them.
+Owns what changes about requirements and design in your own projects: floors, length, where pages live and who accepts them. It only tightens `design:levels`, `design:requirements`, `design:approach` and `design:write`.
 
-- Keep pages short. A brief fits on one screen. At a full level, the requirements fit on one page and the design is as short as its checklist allows. Add a change log line only when the approach changes.
-- These need at least a full level: a change to who or what may act, such as merge authority, gates or credentials; and a store schema that installations already running depend on. Rewriting a development baseline stays at the level `personal:migrations` allows.
-- Requirements and designs live in the repository's `designs/` folder, and the user alone accepts them.
+- Fit a brief on one screen. At a full level, fit the requirements on one page and keep the design as short as its checklist allows. Add a change log line only when the approach changes.
+- Give at least a full level to a change to who or what may act, such as merge authority, gates or credentials, and to a store schema that running installations depend on. Rewriting a development baseline, as `personal:migrations` allows, needs no full level.
+- Keep requirements and designs in the repository's `designs/` folder, for the user alone to accept.
 
 ```text
-Brief, one screen: a facts table, five requirement bullets, the approach in 15 lines, tests, done.
-Full: a new merge gate. designs/merge-gate/requirements.md on one page, then design.md.
-Not full: rewriting the development baseline of a schema nothing installed uses.
+Brief: a facts table, five requirement bullets, the approach in 15 lines, tests.
 ```
 
 ## Check
 
-Check that a brief fits on one screen, that full requirements fit on one page, that a change to who may act or to a live store schema is at least full, and that the pages live in `designs/`.
+Check that a brief fits on one screen, full requirements fit on one page, a change to who may act or to a live store schema is at least full, and the pages live in `designs/`.
