@@ -2,7 +2,7 @@
 
 The `personal` plugin holds four conventions, each written in full in its own skill:
 
-- `personal:replacements`: replace an interface in one cutover. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
+- `personal:replacements`: replace an interface everywhere it is used in the same change, and remove the old one. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
 - `personal:migrations`: rework development migration baselines. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
 - `personal:implementation`: keep implementation proportionate. [Skill](plugins/personal/skills/conventions/implementation/SKILL.md)
 - `personal:designs`: short requirements and designs, and the floors in your own projects. [Skill](plugins/personal/skills/conventions/designs/SKILL.md)
@@ -39,8 +39,6 @@ enabled = true
 ```
 
 Use one delivery method per project to avoid duplicating the rules. Issue tracking and bot access are independent choices.
-
-When upgrading from the previous plugin name, change your marketplace entry and project settings from `personal-standards` to `personal`, then reinstall from the same repository.
 
 ## Merging
 
