@@ -13,4 +13,4 @@ Build a replacement, including a rewrite in another language, as if the old code
 
 ## Check
 
-Check that the change is the smallest that delivers the outcome and removes any path it replaces, each new dependency, abstraction or option has a concrete use, and the normal entry point, meaningful failures and a retry after a halfway failure were exercised. For a replacement, check each part of the paragraph above, and that any part not followed was the owner's explicit decision.
+Check that the change is the smallest that delivers the outcome and removes any path it replaces unless the owner asked to keep it, each new dependency, abstraction or option has a concrete use, and the normal entry point, meaningful failures and a retry after a halfway failure were exercised. For a replacement, check each part of the paragraph above, and that any part not followed was the owner's explicit decision.
