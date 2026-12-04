@@ -2,7 +2,7 @@
 
 | Fact | Value |
 | --- | --- |
-| Status | Proposed, 4 Dec 2026, for Tommy to accept before this merges |
+| Status | Built: accepted by Tommy on 4 Dec 2026 and shipped in this change, in [`personal:implementation`](../plugins/personal/skills/conventions/implementation/SKILL.md) and [`personal:replacements`](../plugins/personal/skills/conventions/replacements/SKILL.md) |
 | Level | Brief: a convention change in a publisher that every session loading `personal` follows (B2, B4); `git revert` undoes it (B1) and it changes no data or permissions (B3, B5) |
 | Source | Tommy, 4 Dec 2026: "if we refactor something or decide to work in another language there should never be this maintained backward compatibility", and "keep the rules generic so it covers all cases" |
 
