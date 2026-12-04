@@ -2,7 +2,7 @@
   "author": {
     "name": "Tommy Seery"
   },
-  "description": "Personal engineering conventions: replacing an interface everywhere it is used in the same change and removing the old one, reworking development migration baselines and keeping implementation proportionate.",
+  "description": "Personal engineering conventions: replacing an interface everywhere it is used in the same change and removing the old one, reworking development migration baselines keeping implementation proportionate and building a replacement as if the old code doesn't exist.",
   "name": "personal",
   "skills": [
     "./skills/conventions/"
