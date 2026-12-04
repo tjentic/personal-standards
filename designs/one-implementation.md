@@ -11,7 +11,7 @@
 - **Problem:** TJentic's Rust core was built to run beside the Python launcher it replaces, on Python's database and with flags only Python needed ([tjentic#330](https://github.com/tjentic/tjentic/issues/330)). About 7,000 lines of Rust were shaped around code that was always going to be deleted. No rule covered a rewrite, and the design kept both running as a detail, not a decision.
 - **Who it's for:** Tommy, and every agent working in a project that selects `personal`.
 - **Goal:** any replacement, from one function to a rewrite in another language, is built on its own terms and switches over in one change.
-- **Keeps:** the contracts the outcome keeps, such as settings files, documented commands and output; stores others share or the owner declared stable; and records that must survive, copied once at the switch.
+- **Keeps:** every contract the outcome keeps, such as documented commands, settings files and output. Data follows `personal:migrations`, unchanged.
 - **Non-goal:** forbidding a staged plan the owner chose.
 - **Constraints:** it stays generic, naming no language, tool or project.
 - **Done when:** an agent planning a rewrite reads the rule wherever it lists the plugin's skills, and a review of a replacement can check each part of it.
@@ -23,4 +23,4 @@ One paragraph and a check clause in `personal:implementation`, which already own
 
 ## Tests
 
-A review of the change against `personal:migrations` and `personal:replacements` finds no contradiction.
+A review of the change finds that the check covers each part of the rule, and no contradiction with `personal:migrations` or `personal:replacements`.
