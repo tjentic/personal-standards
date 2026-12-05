@@ -9,7 +9,7 @@ Owns what your own projects skip because no live customer depends on them, and w
 
 Skip what protects users you don't have:
 
-- **One pull request** from the default branch, built by one agent, unless the owner asks for a split: no staged rollout, stacked layers or integration branch.
+- **One pull request** from the default branch, built by one agent, unless the owner asks for a split or `agent:lanes`' split test holds: no staged rollout, stacked layers or integration branch.
 - **No compatibility** unless the owner asks: the old interface goes in the same PR, as `personal:replacements` says.
 - **Broken interim commits:** only the PR's head must build and pass.
 - **Two review rounds:** fix CRITICAL and HIGH findings and those on lines a fix touched, and file the rest. After round two, hand any open findings to the owner, and merge only if none is CRITICAL or HIGH.
@@ -24,4 +24,4 @@ Keep what protects the owner or can't be undone:
 
 ## Check
 
-Check that the change was one PR by one agent unless the owner asked otherwise, no compatibility path remains unless the owner asked for it, its head passes, review stopped by round two with the rest filed, and nothing in the second list was skipped.
+Check that the change was one PR by one agent unless the owner asked otherwise or the split test held, no compatibility path remains unless the owner asked for it, its head passes, review stopped by round two with the rest filed, open findings were handed to the owner, no CRITICAL or HIGH one stayed open at merge, and nothing in the second list was skipped.
