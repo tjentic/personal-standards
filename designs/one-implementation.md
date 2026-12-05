@@ -10,7 +10,7 @@
 
 - **Problem:** TJentic's Rust core was built to run beside the Python launcher it replaces, on Python's database and with flags only Python needed ([tjentic#330](https://github.com/tjentic/tjentic/issues/330)). About 7,000 lines of Rust were shaped around code that was always going to be deleted. No rule covered a rewrite, and the design kept both running as a detail, not a decision.
 - **Who it's for:** Tommy, and every agent working in a project that selects `personal`.
-- **Goal:** any replacement, from one function to a rewrite in another language, is built on its own terms and switches over in one change.
+- **Goal:** any replacement, from one function to a rewrite in another language, is built on its own terms and switches over in one cutover.
 - **Keeps:** every contract people or other code rely on, such as documented commands, settings files, output and shared stores, unless the owner drops it. Data follows `personal:migrations`, and a one-time conversion at the switch may read the old data. Until the switch, the old code gets only fixes that keep it running and safe.
 - **Non-goal:** forbidding a staged plan the owner chose.
 - **Constraints:** it stays generic, naming no language, tool or project.
