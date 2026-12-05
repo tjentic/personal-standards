@@ -1,0 +1,27 @@
+---
+name: delivery
+description: Use when planning how a change in your own projects is split, built, reviewed and merged, or deciding whether a safeguard meant for live users applies.
+---
+
+# Delivery in your own projects
+
+Owns what your own projects skip because no live customer depends on them, and what they keep. It only tightens `dev:delivery`, `dev:pull-requests`, `dev:branching`, `dev:review`, `design:write` and `agent:lanes`.
+
+Skip what protects users you don't have:
+
+- **One pull request** from the default branch, built by one agent, unless you ask for a split: no staged rollout, stacked layers or integration branch.
+- **No compatibility:** the old interface goes in the same PR, as `personal:replacements` says.
+- **Broken interim commits:** only the PR's head must build and pass.
+- **Two review rounds:** fix CRITICAL and HIGH findings and those on lines a fix touched, and file the rest. After round two, hand any open findings to you.
+- **No parallel agents** on one goal unless `agent:lanes`' split test holds.
+
+Keep what protects you or can't be undone:
+
+- Tests of the real behaviour through the entry point people use, on each supported platform.
+- Your data: back up a store before a build that replaces it, and reset data only as `personal:migrations` says.
+- Secrets and credentials, and the full level `personal:designs` sets for who may approve, merge or use credentials.
+- Anything irreversible or outside the repository: publishing, force-pushing, deleting data or branches, other people, and consumers released separately.
+
+## Check
+
+Check that the change was one PR by one agent unless you asked otherwise, no compatibility path remains, its head passes, review stopped by round two with the rest filed, and nothing in the second list was skipped.

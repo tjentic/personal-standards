@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "personal",
-  "description": "Personal engineering conventions: replacing an interface everywhere it is used in one cutover and removing the old one, reworking development migration baselines, keeping implementation proportionate and building a replacement as if the old code doesn't exist.",
+  "description": "Personal engineering conventions: replacing an interface everywhere it is used in the same change and removing the old one, delivering a goal as one pull request by one agent, reworking development migration baselines, keeping implementation proportionate and building a replacement as if the old code doesn't exist.",
   "author": { "name": "Tommy Seery" },
   "skills": ["./skills/conventions/"]
 }
