@@ -8,7 +8,7 @@ description: Use when choosing the level of a change in your own projects, or wr
 Owns what changes about requirements and design in your own projects: floors, length, where pages live and who accepts them. It only tightens `design:levels`, `design:requirements`, `design:approach` and `design:write`.
 
 - Fit a brief on one screen. At a full level, fit the requirements on one page and keep the design as short as its checklist allows. Add a change log line only when the approach changes.
-- Give at least a full level to a change to who or what may act, such as merge authority, gates or credentials, and to a store schema that running installations depend on. Rewriting a development baseline, as `personal:migrations` allows, needs no full level.
+- Give at least a full level to a change to who or what may approve, merge or use credentials, such as merge authority, the review gate or credentials (which CI jobs a change runs is not one of these), and to a store schema that running installations depend on. Rewriting a development baseline, as `personal:migrations` allows, needs no full level.
 - Keep requirements and designs in the repository's `designs/` folder, for the user alone to accept.
 
 ```text
@@ -17,4 +17,4 @@ Brief: a facts table, five requirement bullets, the approach in 15 lines, tests.
 
 ## Check
 
-Check that a brief fits on one screen, full requirements fit on one page, a change to who may act or to a live store schema is at least full, and the pages live in `designs/`.
+Check that a brief fits on one screen, full requirements fit on one page, a change to who or what may approve, merge or use credentials, or to a live store schema, is at least full, and the pages live in `designs/`.
