@@ -1,11 +1,11 @@
 ---
 name: replacements
-description: Use when a change replaces an interface such as a command, file format, API or name that people, code or tools already use.
+description: Use when a change replaces an interface such as a command, file format, API or name that people, code or tools already use, or rewrites code, such as a move to another language.
 ---
 
 # Replacements
 
-Owns how an interface is replaced: finding its users, updating them together, removing what it superseded and verifying the new one.
+Owns how an interface is replaced and how a rewrite is built: finding its users, updating them together, removing what it superseded and verifying the new one.
 
 Find the people, code and tools that use the old interface. Replace it in one pull request into the default branch, as `personal:delivery` says. In that pull request, update known callers, project configuration, installed command registrations, generated files and documentation, and remove superseded names, aliases, adapters and fallback paths as `personal:implementation` says. Coordinate with consumers released separately. Bring existing data to the new format, following `personal:migrations` for a database.
 
@@ -13,7 +13,7 @@ Verify through the entry point people use on each supported platform. For a rena
 
 ## Rewrites
 
-For a rewrite, such as a move to another language, delete the old code in the PR's first commit. Then build the new code module by module in dependency order, running each module's targeted tests locally and the full suite at the end. A design's stages are commits in that PR, not PRs. Review the PR once its head builds, within `personal:delivery`'s round limit. Contracts and data follow `personal:implementation`.
+For a rewrite, such as a move to another language, delete the old code in the PR's first commit. Then build the new code module by module in dependency order, running each module's targeted tests locally and the full suite at the end. A design's stages are commits in that PR, not PRs, unless the owner asks for a split. Review the PR once its head builds, within `personal:delivery`'s round limit. Contracts and data follow `personal:implementation`.
 
 ## Check
 
