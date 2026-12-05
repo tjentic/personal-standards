@@ -2,7 +2,7 @@
 
 The `personal` plugin holds four conventions, each written in full in its own skill:
 
-- `personal:replacements`: replace an interface everywhere it is used in the same change, and remove the old one. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
+- `personal:replacements`: replace an interface everywhere it is used in one cutover, and remove the old one. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
 - `personal:migrations`: rework development migration baselines. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
 - `personal:implementation`: keep implementation proportionate, and build a replacement as if the old code doesn't exist. [Skill](plugins/personal/skills/conventions/implementation/SKILL.md)
 - `personal:designs`: short requirements and designs, and the floors in your own projects. [Skill](plugins/personal/skills/conventions/designs/SKILL.md)

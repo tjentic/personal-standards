@@ -13,4 +13,4 @@ Verify through the entry point people use on each supported platform. For a rena
 
 ## Check
 
-Check that, at the cutover, every caller, configuration, registration, generated file and document of the old interface changed, no name, alias, adapter or fallback for it remains, and the new one works through the entry point people use on each supported platform, unless the owner explicitly decided otherwise.
+Check that the default branch switched in one merge, with only the cutover pull request targeting it, and at the cutover every caller, configuration, registration, generated file and document of the old interface changed, no name, alias, adapter or fallback for it remains, and the new one works through the entry point people use on each supported platform, unless the owner explicitly decided otherwise.
