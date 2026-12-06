@@ -4,7 +4,7 @@
 | --- | --- |
 | Status | Built: accepted by Tommy on 4 Dec 2026 and shipped in this change, in [`personal:implementation`](../plugins/personal/skills/conventions/implementation/SKILL.md) and [`personal:replacements`](../plugins/personal/skills/conventions/replacements/SKILL.md) |
 | Level | Brief: a convention change in a publisher that every session loading `personal` follows (B2, B4); `git revert` undoes it (B1) and it changes no data or permissions (B3, B5) |
-| Source | Tommy, 4 Dec 2026: when we refactor something or move to another language, backward compatibility is not maintained, and the rules stay generic so that they cover all cases |
+| Source | Tommy, 4 Dec 2026: backward compatibility is never to be maintained when we refactor something or move to another language, and the rules stay generic so that they cover all cases (paraphrased) |
 
 ## Requirements
 
