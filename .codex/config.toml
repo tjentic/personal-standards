@@ -2,11 +2,17 @@
 source_type = "git"
 source = "https://github.com/tjentic/marketplace.git"
 
-[plugins."personal@tjentic"]
-enabled = true
-
 [plugins."design@tjentic"]
 enabled = true
 
 [plugins."template@tjentic"]
+enabled = true
+
+[plugins."agent@tjentic"]
+enabled = true
+
+[plugins."dev@tjentic"]
+enabled = true
+
+[plugins."github@tjentic"]
 enabled = true
