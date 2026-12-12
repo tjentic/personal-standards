@@ -1,6 +1,6 @@
 ---
 name: replacements
-description: Use when replacing, renaming or reviewing the replacement of an interface that people, code or tools already use, such as a command, its output, a file format, API or name, or rewriting code, such as porting it.
+description: Use when planning, making or reviewing the replacement or renaming of an interface people, code or tools already use, such as a command, its output, a file format, API or name, or a rewrite, such as a port to another language.
 ---
 
 # Replacements
