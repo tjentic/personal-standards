@@ -1,6 +1,6 @@
 ---
 name: delivery
-description: Use when planning how a change in the user's own projects is split, built, reviewed and merged, or deciding whether a safeguard meant for live users applies there.
+description: Use when planning, reviewing or merging a change in the user's own projects, handling its review rounds, or deciding whether a safeguard meant for live users applies there.
 ---
 
 # Delivery in your own projects
