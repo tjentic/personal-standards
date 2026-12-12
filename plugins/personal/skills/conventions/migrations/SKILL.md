@@ -1,6 +1,6 @@
 ---
 name: migrations
-description: Use when a change reworks, rewrites or resets a database's migration history or baseline while the schema is still in development.
+description: Use when editing, squashing, rewriting or resetting a database's migration files or baseline while its schema is still in development.
 ---
 
 # Migrations

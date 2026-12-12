@@ -1,6 +1,6 @@
 ---
 name: implementation
-description: Use when planning or implementing a change, especially one that replaces or rewrites existing code, adds a dependency, abstraction or configuration option, or touches an operation that can fail halfway.
+description: Use when writing or changing code for any change, especially replacing or rewriting code, adding a dependency, abstraction or setting, or touching an operation that can fail halfway.
 ---
 
 # Implementation
