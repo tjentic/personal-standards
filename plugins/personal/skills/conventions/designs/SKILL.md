@@ -1,6 +1,6 @@
 ---
 name: designs
-description: Use when choosing the level of a change in your own projects, or writing its requirements and design, to keep them short and set the floors that apply there.
+description: Use when choosing a change's design level, or writing or reviewing its requirements or design, in the user's own projects.
 ---
 
 # Designs in your own projects
