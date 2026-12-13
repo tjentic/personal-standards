@@ -16,9 +16,9 @@ Owns which steps in your own projects wait for the owner's yes. It relaxes every
   - spending money
 - Everything else the owner asked for, in any words, is approved, including moves, transfers, renames and resets. A brief and a change's level need no separate yes; lower a full level only when the owner asks.
 - A request covers the steps it needs, except one that no backup can undo, such as publishing or sending, or one that deletes or overwrites what other people own or share: take those only when the owner asked for that step itself.
-- Before a hard-to-undo step, back up what it would lose to somewhere the step can't reach, check that the backup restores, then do it without asking. Where that fails, leave the step undone. Make no backup of what the owner asked to destroy for good, such as a leaked secret, or said needs none.
+- Before a hard-to-undo step, back up what it would lose to somewhere the step can't reach and no more readable than the original, check that the backup restores, then do it without asking. Never commit or push a backup that holds a secret or private data. Where that fails, leave the step undone. Make no backup of what the owner asked to destroy for good, such as a leaked secret, or said needs none.
 - Park nothing else as waiting on the owner. Record a blocked item in the tracker with its reason.
 
 ## Check
 
-Check that each listed step taken had the owner's yes first and no other yes was asked or waited for; each hard-to-undo step came from a request, after a checked backup of what it would lose unless the owner wanted it gone for good or said it needs none; each step no backup undoes, or on what others own or share, was asked for itself; and each blocked item is in the tracker with its reason.
+Check that each listed step taken had the owner's yes first and no other yes was asked or waited for; each hard-to-undo step came from a request, after a checked and equally private backup of what it would lose unless the owner wanted it gone for good or said it needs none; each step no backup undoes, or that deletes or overwrites what others own or share, was asked for itself; and each blocked item is in the tracker with its reason.
