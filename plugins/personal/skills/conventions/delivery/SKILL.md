@@ -5,7 +5,7 @@ description: Use when planning, splitting, building, reviewing or merging a chan
 
 # Delivery in your own projects
 
-Owns what your own projects skip because no live customer depends on them, and what they keep. It relaxes `dev:delivery`, `dev:pull-requests`, `dev:branching`, `dev:review`, `design:write` and `agent:lanes` only as listed here, and keeps their other rules.
+Owns what your own projects skip because no live customer depends on them, and what they keep. It relaxes `dev:delivery`, `dev:pull-requests`, `dev:branching`, `dev:review`, `design:write` and `agent:lanes` only as listed here, and keeps their other rules; [personal:approval](../approval/SKILL.md) owns what waits for the owner's yes.
 
 Skip what protects users you don't have:
 

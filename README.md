@@ -1,7 +1,8 @@
 # Personal standards
 
-The `personal` plugin holds five conventions, each written in full in its own skill:
+The `personal` plugin holds six conventions, each written in full in its own skill:
 
+- `personal:approval`: only a short list of steps waits for your yes; it is always on. [Skill](plugins/personal/skills/conventions/approval/SKILL.md)
 - `personal:replacements`: replace an interface everywhere it is used in the same change, and remove the old one. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
 - `personal:delivery`: one pull request by one agent from the default branch, what your own projects skip and what they keep. [Skill](plugins/personal/skills/conventions/delivery/SKILL.md)
 - `personal:migrations`: rework development migration baselines. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
