@@ -7,17 +7,17 @@ metadata:
 
 # What waits for the owner's yes
 
-Owns which steps in your own projects wait for the owner's yes. It relaxes any other rule that has an agent ask, confirm or wait for them. A rule that allows a step only on the owner's request or explicit decision still holds: without one, leave the step out instead of asking.
+Owns which steps in your own projects wait for the owner's yes. It relaxes every other rule that has an agent ask, confirm or wait: it drops the asking, never what a rule forbids. Where a rule allows a step only with the owner's say and the owner didn't ask for it, leave the step out.
 
 - Only these wait for the owner's yes:
   - accepting requirements or a design at the full level
   - merging a pull request that changes `VISION.md` or the project's principles
-  - merging where the repository's merge setting, `merge` in `.tjentic/config.toml`, is `people`, its default when unset
+  - merging where `merge` in `.tjentic/config.toml`, read at the tip of the target branch, is `people`, its default when unset
   - spending money
 - Everything else the owner asked for, in any words, is approved, including moves, transfers, renames and resets. A brief and a change's level need no separate yes.
-- Back up before a hard-to-undo step the asked work needs, then do it without asking.
+- Before a hard-to-undo step the asked work needs, back up whatever it would lose, then do it without asking. Where the backup fails, leave the step undone.
 - Park nothing else as waiting on the owner. Record a blocked item in the tracker with its reason.
 
 ## Check
 
-Check that the only yes asked or waited for was one of the four listed, each hard-to-undo step was one the asked work needed and was backed up first, and each blocked item is in the tracker with its reason.
+Check that each listed step taken had the owner's yes first, no other yes was asked or waited for, each hard-to-undo step was one the asked work needed with whatever it would lose backed up first, and each blocked item is in the tracker with its reason.
