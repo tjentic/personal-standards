@@ -1,7 +1,8 @@
 # Personal standards
 
-The `personal` plugin holds five conventions, each written in full in its own skill:
+The `personal` plugin holds six conventions, each written in full in its own skill:
 
+- `personal:approval`: only a short list of steps waits for your yes; it is marked always-on. [Skill](plugins/personal/skills/conventions/approval/SKILL.md)
 - `personal:replacements`: replace an interface everywhere it is used in the same change, and remove the old one. [Skill](plugins/personal/skills/conventions/replacements/SKILL.md)
 - `personal:delivery`: one pull request by one agent from the default branch, what your own projects skip and what they keep. [Skill](plugins/personal/skills/conventions/delivery/SKILL.md)
 - `personal:migrations`: rework development migration baselines. [Skill](plugins/personal/skills/conventions/migrations/SKILL.md)
@@ -12,7 +13,7 @@ Quizzes and debriefs belong to the [learning plugin](https://github.com/tommysta
 
 ## Layout
 
-This repository follows the [plugin-template](https://github.com/tommystandards/plugin-template) layout. The plugin lives at `plugins/personal/`, and each convention is `skills/conventions/<name>/SKILL.md` inside it. Both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` list `./skills/conventions/`. The plugin has no hooks. Claude Code and Codex list each skill by its description, and TJentic puts the conventions in front of the model.
+This repository follows the [plugin-template](https://github.com/tommystandards/plugin-template) layout. The plugin lives at `plugins/personal/`, and each convention is `skills/conventions/<name>/SKILL.md` inside it. Both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` list `./skills/conventions/`. The plugin has no hooks. Claude Code and Codex list each skill by its description, and TJentic puts the conventions in front of the model. `metadata.always-on` marks a skill whose text every agent should get. TJentic reads the mark once [tjentic#504](https://github.com/tjentic/tjentic/pull/504) ships; until then Claude's subagents don't get it, and without TJentic a skill loads only when its description matches.
 
 ## Enable the plugin for a project
 
