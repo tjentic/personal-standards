@@ -7,7 +7,7 @@ description: Use when adding, generating, editing, squashing, rewriting, resetti
 
 Owns when a development migration baseline may be rewritten and what is preserved and backed up first.
 
-Establish which databases depend on the migration history and which records must survive. While the schema is in development, rewrite the baseline and rebuild or reset the databases that depend on it in place of carry-forward migrations, then verify the application against a fresh database built from the baseline. Keep upgrade migrations only for a schema the owner has declared stable, and test them on a representative copy. Reset or delete data, backing it up or not, as [personal:approval](../approval/SKILL.md) says, then restore the records that must survive.
+Establish which databases depend on the migration history and which records must survive. While the schema is in development, rewrite the baseline and rebuild or reset the databases that depend on it in place of carry-forward migrations, then verify the application against a fresh database built from the baseline. Keep upgrade migrations only for a schema the owner has declared stable, and test them on a representative copy. Before a reset or delete, save the records that must survive, even when no backup of the rest is wanted. Then reset or delete as [personal:approval](../approval/SKILL.md) says, and restore those records.
 
 ## Check
 
