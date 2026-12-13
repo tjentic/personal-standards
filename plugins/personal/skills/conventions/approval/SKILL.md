@@ -7,7 +7,7 @@ metadata:
 
 # What waits for the owner's yes
 
-Owns which steps in your own projects wait for the owner's yes. It relaxes every other rule that has an agent ask, confirm or wait: it drops the asking, never what a rule forbids. Where a rule allows a step only with the owner's say and the owner didn't ask for it, leave the step out.
+Owns which steps in your own projects wait for the owner's yes. It relaxes every other rule that has an agent ask for the owner's yes or wait for it: it drops the asking, never what a rule forbids. Where a rule allows a step only with the owner's say and the owner didn't ask for it, leave the step out.
 
 - Only these wait for the owner's yes:
   - accepting requirements or a design at the full level
