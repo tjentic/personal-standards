@@ -7,7 +7,7 @@ metadata:
 
 # What waits for the owner's yes
 
-Owns which steps in your own projects wait for the owner's yes. It relaxes any other rule that has an agent ask, confirm or wait for them. A rule that allows a step only on the owner's request or decision still holds.
+Owns which steps in your own projects wait for the owner's yes. It relaxes any other rule that has an agent ask, confirm or wait for them. A rule that allows a step only on the owner's request or explicit decision still holds: without one, leave the step out instead of asking.
 
 - Only these wait for the owner's yes:
   - accepting requirements or a design at the full level
@@ -20,4 +20,4 @@ Owns which steps in your own projects wait for the owner's yes. It relaxes any o
 
 ## Check
 
-Check that the only yes asked or waited for was one of the four listed, each hard-to-undo step was one the asked work needed, backed up first where anything could be, and each blocked item is in the tracker with its reason.
+Check that the only yes asked or waited for was one of the four listed, each hard-to-undo step was one the asked work needed and was backed up first, and each blocked item is in the tracker with its reason.
