@@ -9,11 +9,11 @@ The `personal` plugin holds six conventions, each written in full in its own ski
 - `personal:implementation`: keep implementation proportionate, and build a replacement as if the old code doesn't exist. [Skill](plugins/personal/skills/conventions/implementation/SKILL.md)
 - `personal:designs`: short requirements and designs, and the floors in your own projects. [Skill](plugins/personal/skills/conventions/designs/SKILL.md)
 
-Quizzes and debriefs belong to the [learning plugin](https://github.com/tjentic/learning-standards).
+Quizzes and debriefs belong to the [learning plugin](https://github.com/tommystandards/learning-standards).
 
 ## Layout
 
-This repository follows the [plugin-template](https://github.com/tjentic/plugin-template) layout. The plugin lives at `plugins/personal/`, and each convention is `skills/conventions/<name>/SKILL.md` inside it. Both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` list `./skills/conventions/`. The plugin has no hooks. Claude Code and Codex list each skill by its description, and TJentic puts the conventions in front of the model. `metadata.always-on` marks a skill whose text every agent should get. TJentic reads the mark once [tjentic#504](https://github.com/tjentic/tjentic/pull/504) ships; until then Claude's subagents don't get it, and without TJentic a skill loads only when its description matches.
+This repository follows the [plugin-template](https://github.com/tommystandards/plugin-template) layout. The plugin lives at `plugins/personal/`, and each convention is `skills/conventions/<name>/SKILL.md` inside it. Both `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` list `./skills/conventions/`. The plugin has no hooks. Claude Code and Codex list each skill by its description, and TJentic puts the conventions in front of the model. `metadata.always-on` marks a skill whose text every agent should get. TJentic reads the mark once [tjentic#504](https://github.com/tjentic/tjentic/pull/504) ships; until then Claude's subagents don't get it, and without TJentic a skill loads only when its description matches.
 
 ## Enable the plugin for a project
 
@@ -22,7 +22,7 @@ Add the tjentic marketplace and install the plugin in the host you use, then sta
 **Claude Code.** Local scope enables the plugin in that project for your account.
 
 ```sh
-claude plugin marketplace add tjentic/marketplace
+claude plugin marketplace add tommystandards/marketplace
 claude plugin install personal@tjentic --scope local
 ```
 
