@@ -19,7 +19,7 @@ Keep what protects the owner or can't be undone:
 
 - Tests of the real behaviour through the entry point people use, on each supported platform.
 - The owner's data: back up a store before a build that replaces it, as [personal:approval](../approval/SKILL.md) says, and reset data only as `personal:migrations` says.
-- Secrets and credentials, and the full level `personal:designs` sets for who may approve, merge or use credentials.
+- Secrets and credentials, and the full level `personal:designs` sets, where it applies, for who may approve, merge or use credentials.
 - Anything irreversible or outside the repository: publishing, force-pushing, deleting data or branches, other people, and consumers released separately.
 
 ## Check
